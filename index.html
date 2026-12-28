@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Atelier Everyday: Manual Kits for Tile, Coats and Car Cabins</title>
-<meta name="description" content="Three battery-free manual care kits for bathroom grout, wool coats and sofas, and car cabins with tracked US and Germany delivery." />
+<meta name="description" content="Four battery-free manual care kits for shower glass, bathroom grout, wool coats and sofas, and car cabins with tracked US and Germany delivery." />
 <style>
 /* Hallmark · v2.0.0 · theme: custom (wool-linen-copper) · genre: editorial · posture: restrained · nav: edge-aligned · footer: quiet-bar · hero: split-product · signature: three-kit manual catalog */
   :root {
@@ -75,7 +75,7 @@
   .catalog { padding: 44px 0 56px; }
   .sec-title { font-size: 24px; font-weight: 600; margin-bottom: 8px; text-wrap: balance; }
   .sec-sub { color: var(--ink-2); margin-bottom: 28px; max-width: 640px; }
-  .cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+  .cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
   .card {
     background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-lg);
     overflow: hidden; display: flex; flex-direction: column; min-width: 0;
@@ -210,6 +210,23 @@
             </div>
           </div>
         </article>
+        <article class="card">
+          <div class="card-img">
+            <img src="./assets/clearglide_hero.jpg" alt="ClearGlide 2-piece matte-white silicone shower squeegee and no-drill bracket" />
+          </div>
+          <div class="card-body">
+            <h2 data-i18n="s_title">ClearGlide 2-Piece Silicone Squeegee Kit</h2>
+            <div class="card-spec" data-i18n="s_meta">Shower Glass, Mirrors &amp; Windows (2 Pieces)</div>
+            <p data-i18n="s_desc">Weighted 28cm steel-core silicone blade with integrated hanging loop plus a no-drill tile bracket for streak-free glass care.</p>
+            <div class="price-row">
+              <div class="price-head">
+                <div class="price" id="s-price">$24.00</div>
+                <div class="ship-note" data-i18n="s_ship">Tracked US | 2-kit $40</div>
+              </div>
+              <a href="./clearglide.html" class="btn-primary" data-i18n="s_cta">View ClearGlide</a>
+            </div>
+          </div>
+        </article>
       </div>
     </div>
   </section>
@@ -262,6 +279,10 @@ const I18N = {
     c_title: "CabinClear 7-Piece Car Interior Kit",
     c_desc: "Alcohol-free touchscreen mist, two vent dust gels, three soft-bristle trim brushes, and a 380 GSM cloth packed flat for your glove box.",
     c_price: "$32.00", c_ship: "Tracked US | 2-car $54", c_cta: "View CabinClear",
+    s_meta: "Shower Glass, Mirrors & Windows (2 Pieces)",
+    s_title: "ClearGlide 2-Piece Silicone Squeegee Kit",
+    s_desc: "Weighted 28cm steel-core silicone blade with integrated hanging loop plus a no-drill tile bracket for streak-free glass care.",
+    s_price: "$24.00", s_ship: "Tracked US | 2-kit $40", s_cta: "View ClearGlide",
     s1_t: "Tracked US & DE dispatch", s1_d: "Orders ship with tracking numbers in 6 to 10 days to the US and 7 to 11 business days to Germany.",
     s2_t: "Surface-specific tools", s2_d: "Separate blades and soft bristles protect tile grout, cashmere knits, and anti-glare car displays.",
     s3_t: "30-day return guarantee", s3_d: "Test the kit at home or in your car and request a return within 30 days if it does not fit your routine.",
@@ -286,6 +307,10 @@ const I18N = {
     c_title: "CabinClear 7-teiliges Auto-Set",
     c_desc: "Alkoholfreies Display-Spray, zwei Reinigungsgels für Lüftungsschlitze, drei weiche Pinsel und ein 380-GSM-Tuch flach fürs Handschuhfach.",
     c_price: "36,90 €", c_ship: "inkl. 19% MwSt. | 2er 62,00 €", c_cta: "CabinClear ansehen",
+    s_meta: "Duschglas, Spiegel & Fenster (2 Teile)",
+    s_title: "ClearGlide 2-teiliges Silikonabzieher-Set",
+    s_desc: "Beschwerte 28-cm-Silikonlippe mit Stahlkern und Schlaufe plus Klebehaken ohne Bohren für streifenfreies Glas.",
+    s_price: "28,90 €", s_ship: "inkl. 19% MwSt. | 2er 48,90 €", s_cta: "ClearGlide ansehen",
     s1_t: "Versand mit Tracking", s1_d: "Lieferung nach Deutschland mit Sendungsverfolgung in 7 bis 11 Werktagen inklusive IOSS-Verzollung.",
     s2_t: "Werkzeuge nach Material", s2_d: "Getrennte Bürsten, Klingen und weiche Borsten schützen Fugen, Kaschmir und matte Displays.",
     s3_t: "30 Tage Rückgaberecht", s3_d: "Zuhause oder im Auto testen und bei Nichtgefallen innerhalb von 30 Tagen zurückgeben.",
@@ -304,6 +329,7 @@ function setMarket(m) {
   document.getElementById("g-price").textContent = c.g_price;
   document.getElementById("w-price").textContent = c.w_price;
   document.getElementById("c-price").textContent = c.c_price;
+  document.getElementById("s-price").textContent = c.s_price;
 }
 document.getElementById("btn-us").addEventListener("click", () => setMarket("us"));
 document.getElementById("btn-de").addEventListener("click", () => setMarket("de"));
