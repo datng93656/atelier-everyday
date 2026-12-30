@@ -261,6 +261,23 @@
             </div>
           </div>
         </article>
+        <article class="card">
+          <div class="card-img">
+            <img src="./assets/drainpop_hero.jpg" alt="DrainPop 3-piece silicone suction shower hair-catcher mats and 304 stainless pop-up sink drain core" />
+          </div>
+          <div class="card-body">
+            <h2 data-i18n="dp_title">DrainPop 3-Piece Silicone Drain &amp; Sink Set</h2>
+            <div class="card-spec" data-i18n="dp_meta">Shower &amp; Sink Drain Care (3 Pieces)</div>
+            <p data-i18n="dp_desc">Two 4-suction silicone shower hair-catcher mats paired with a brass-core 304 stainless pop-up sink stopper with lift-out basket for 34-40mm drains.</p>
+            <div class="price-row">
+              <div class="price-head">
+                <div class="price" id="dp-price">$26.00</div>
+                <div class="ship-note" data-i18n="dp_ship">Tracked US | 2-kit $44</div>
+              </div>
+              <a href="./drainpop.html" class="btn-primary" data-i18n="dp_cta">View DrainPop</a>
+            </div>
+          </div>
+        </article>
       </div>
     </div>
   </section>
@@ -325,6 +342,10 @@ const I18N = {
     a_title: "AirCrisp 4-Piece Silicone Air-Fryer Kit",
     a_desc: "Two 20cm ribbed charcoal silicone air-fryer trays with reinforced handles, a food-grade basting brush, and a magnetic 40-food temperature guide.",
     a_price: "$26.00", a_ship: "Tracked US | 2-kit $44", a_cta: "View AirCrisp",
+    dp_meta: "Shower & Sink Drain Care (3 Pieces)",
+    dp_title: "DrainPop 3-Piece Silicone Drain & Sink Set",
+    dp_desc: "Two 4-suction silicone shower hair-catcher mats paired with a brass-core 304 stainless pop-up sink stopper with lift-out basket for 34-40mm drains.",
+    dp_price: "$26.00", dp_ship: "Tracked US | 2-kit $44", dp_cta: "View DrainPop",
     s1_t: "Tracked US & DE dispatch", s1_d: "Orders ship with tracking numbers in 6 to 10 days to the US and 7 to 11 business days to Germany.",
     s2_t: "Surface-specific tools", s2_d: "Separate blades and soft bristles protect tile grout, cashmere knits, and anti-glare car displays.",
     s3_t: "30-day return guarantee", s3_d: "Test the kit at home or in your car and request a return within 30 days if it does not fit your routine.",
@@ -361,6 +382,10 @@ const I18N = {
     a_title: "AirCrisp 4-teiliges Silikon-Heißluftfritteusen-Set",
     a_desc: "Zwei gerippte 20-cm-Silikoneinsätze in Anthrazit mit Tragegriffen, ein Silikon-Backpinsel und eine magnetische 40-Gerichte-Garzeittabelle.",
     a_price: "30,90 €", a_ship: "inkl. 19% MwSt. | 2er 51,90 €", a_cta: "AirCrisp ansehen",
+    dp_meta: "Dusche & Waschbecken (3 Teile)",
+    dp_title: "DrainPop 3-teiliges Silikon-Haarsieb & Stöpsel-Set",
+    dp_desc: "Zwei Silikon-Haarsiebe mit 4 Saugnäpfen plus 304-Edelstahl-Pop-Up-Ventil samt Filterkorb für 34–40-mm-Becken.",
+    dp_price: "29,90 €", dp_ship: "inkl. 19% MwSt. | 2er 50,90 €", dp_cta: "DrainPop ansehen",
     s1_t: "Versand mit Tracking", s1_d: "Lieferung nach Deutschland mit Sendungsverfolgung in 7 bis 11 Werktagen inklusive IOSS-Verzollung.",
     s2_t: "Werkzeuge nach Material", s2_d: "Getrennte Bürsten, Klingen und weiche Borsten schützen Fugen, Kaschmir und matte Displays.",
     s3_t: "30 Tage Rückgaberecht", s3_d: "Zuhause oder im Auto testen und bei Nichtgefallen innerhalb von 30 Tagen zurückgeben.",
@@ -382,6 +407,7 @@ function setMarket(m) {
   document.getElementById("s-price").textContent = c.s_price;
   document.getElementById("d-price").textContent = c.d_price;
   document.getElementById("a-price").textContent = c.a_price;
+  document.getElementById("dp-price").textContent = c.dp_price;
 }
 document.getElementById("btn-us").addEventListener("click", () => setMarket("us"));
 document.getElementById("btn-de").addEventListener("click", () => setMarket("de"));
